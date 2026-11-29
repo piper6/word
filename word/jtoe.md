@@ -276,3 +276,4 @@ be followed byの逆\be preceded by
 怪しい情報商材\sketchy online courses
 しょうもない文法事項\petty grammar rules
 (友達同士の)集まり\get-together
+日用品\household items
