@@ -973,3 +973,4 @@ swap out pikachu for raichu
 rooster\おんどり
 plaster\壁土　絆創膏
 soak up sounds\音を吸収する
+giggle\くすくす笑う
