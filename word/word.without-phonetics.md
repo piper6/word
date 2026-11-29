@@ -971,3 +971,4 @@ cost/gross profit/selling price
 turnip\かぶ
 swap out pikachu for raichu
 rooster\おんどり
+plaster\壁土　絆創膏
