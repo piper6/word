@@ -970,3 +970,4 @@ sturdy cabin\頑丈な小屋
 cost/gross profit/selling price
 turnip\かぶ
 swap out pikachu for raichu
+rooster\おんどり
