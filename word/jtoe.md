@@ -279,3 +279,4 @@ be followed byの逆\be preceded by
 日用品\household items
 しょうもない助言、言い訳、主張\lame
 〜するほど好きではない\do not like it enough to
+〜を前にして\in the face of
