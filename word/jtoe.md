@@ -277,3 +277,4 @@ be followed byの逆\be preceded by
 しょうもない文法事項\petty grammar rules
 (友達同士の)集まり\get-together
 日用品\household items
+しょうもない助言、言い訳、主張\lame
