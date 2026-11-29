@@ -71,7 +71,7 @@ charges admission
 正社員\full-time employee
 知り合う\meet
 タスクに取り組む\work on tasks
-サークルで出会う\met throhgh a community
+サークルで出会う\met through a community
 どこかで\at some point
 忙しい\be busy with
 こんなことになるなんて思ってもいなかった\I never thought things would turn out like this
