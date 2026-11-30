@@ -974,3 +974,4 @@ rooster\おんどり
 plaster\壁土　絆創膏
 soak up sounds\音を吸収する
 giggle\くすくす笑う
+ditch\排水溝、捨てる
