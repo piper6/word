@@ -284,3 +284,4 @@ be followed byの逆\be preceded by
 めっちゃ微妙\it's so mid
 舐めるな\don't underestimate
 苦労を経験する\go through hardships
+見当がつかない　無知\clueless
