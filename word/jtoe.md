@@ -283,3 +283,4 @@ be followed byの逆\be preceded by
 ごちゃごちゃしている考えを整理する\sort out
 めっちゃ微妙\it's so mid
 舐めるな\don't underestimate
+苦労を経験する\go through hardships
