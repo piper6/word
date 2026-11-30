@@ -282,3 +282,4 @@ be followed byの逆\be preceded by
 〜を前にして\in the face of
 ごちゃごちゃしている考えを整理する\sort out
 めっちゃ微妙\it's so mid
+舐めるな\don't underestimate
