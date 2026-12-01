@@ -977,3 +977,4 @@ giggle\くすくす笑う
 ditch\排水溝、捨てる
 smug\ひとりよがりの、自己満足している
 without further ado\前置きはこの辺にして
+lightning rod\避雷針
