@@ -288,3 +288,4 @@ be followed byの逆\be preceded by
 生涯にわたって役に立つ\benefit someone throughout their life
 〜という概念があってさ\there is this concept called
 アットホーム\inviting atmosphere
+駆け出し\novice
