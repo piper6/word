@@ -289,3 +289,4 @@ be followed byの逆\be preceded by
 〜という概念があってさ\there is this concept called
 アットホーム\inviting atmosphere
 駆け出し\novice
+本質\crux
