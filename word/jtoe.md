@@ -287,3 +287,4 @@ be followed byの逆\be preceded by
 見当がつかない　無知\clueless
 生涯にわたって役に立つ\benefit someone throughout their life
 〜という概念があってさ\there is this concept called
+アットホーム\inviting atmosphere
