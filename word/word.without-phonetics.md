@@ -979,3 +979,4 @@ smug\ひとりよがりの、自己満足している
 without further ado\前置きはこの辺にして
 lightning rod\避雷針
 perjury\偽証罪
+saliva\唾液
