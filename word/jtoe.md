@@ -290,3 +290,4 @@ be followed byの逆\be preceded by
 アットホーム\inviting atmosphere
 駆け出し\novice
 本質\crux
+ピッタリ対応する言葉\exact equivalent
