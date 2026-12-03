@@ -982,3 +982,4 @@ perjury\偽証罪
 saliva\唾液
 cupboard\食器棚
 a suspension bridge\吊り橋
+basin(盆地ではない)\洗面台
