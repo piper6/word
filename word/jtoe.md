@@ -291,3 +291,4 @@ be followed byの逆\be preceded by
 駆け出し\novice
 本質\crux
 ピッタリ対応する言葉\exact equivalent
+追い風\wind at my back
