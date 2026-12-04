@@ -292,3 +292,4 @@ be followed byの逆\be preceded by
 本質\crux
 ピッタリ対応する言葉\exact equivalent
 追い風\wind at my back
+運ゲー\luck-based game
