@@ -986,3 +986,4 @@ basin(盆地ではない)\洗面台
 brittle\脆い、痛みやすい
 murdered in cold blood\なんの情けもなく
 rubber\ゴム
+this book smacks of fascism\ファシズムの香りがする
