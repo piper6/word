@@ -967,3 +967,28 @@ quicksand\流砂
 a loaf of bread\ひとかたまり
 facet\(物事の)面
 sturdy cabin\頑丈な小屋
+cost/gross profit/selling price
+turnip\かぶ
+swap out pikachu for raichu
+rooster\おんどり
+plaster\壁土　絆創膏
+soak up sounds\音を吸収する
+giggle\くすくす笑う
+ditch\排水溝、捨てる
+smug\ひとりよがりの、自己満足している
+without further ado\前置きはこの辺にして
+lightning rod\避雷針
+perjury\偽証罪
+saliva\唾液
+cupboard\食器棚
+a suspension bridge\吊り橋
+basin(盆地ではない)\洗面台
+brittle\脆い、痛みやすい
+murdered in cold blood\なんの情けもなく
+rubber\ゴム
+this book smacks of fascism\ファシズムの香りがする
+took his life\自殺した
+I'll not coddle you\甘やかさない
+porch\玄関
+carpenter\大工
+cuff\袖口　手錠

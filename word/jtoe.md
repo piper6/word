@@ -71,7 +71,7 @@ charges admission
 正社員\full-time employee
 知り合う\meet
 タスクに取り組む\work on tasks
-サークルで出会う\met throhgh a community
+サークルで出会う\met through a community
 どこかで\at some point
 忙しい\be busy with
 こんなことになるなんて思ってもいなかった\I never thought things would turn out like this
@@ -266,3 +266,30 @@ be followed byの逆\be preceded by
 手渡す\hand something to someone
 強制終了させる\forcibly end
 知名度\public awareness
+ホワイトカラー\white-collar workers
+動機を与える\give someone an incentive to do
+より高い税を課す\impose higher taxes on
+に有害\detrimental to health
+精算する\settle up
+業務を遂行する\carry out one's duties
+常習犯\repeat offender
+怪しい情報商材\sketchy online courses
+しょうもない文法事項\petty grammar rules
+(友達同士の)集まり\get-together
+日用品\household items
+しょうもない助言、言い訳、主張\lame
+〜するほど好きではない\do not like it enough to
+〜を前にして\in the face of
+ごちゃごちゃしている考えを整理する\sort out
+めっちゃ微妙\it's so mid
+舐めるな\don't underestimate
+苦労を経験する\go through hardships
+見当がつかない　無知\clueless
+生涯にわたって役に立つ\benefit someone throughout their life
+〜という概念があってさ\there is this concept called
+アットホーム\inviting atmosphere
+駆け出し\novice
+本質\crux
+ピッタリ対応する言葉\exact equivalent
+追い風\wind at my back
+運ゲー\luck-based game
