@@ -991,3 +991,4 @@ took his life\自殺した
 I'll not coddle you\甘やかさない
 porch\玄関
 carpenter\大工
+cuff\袖口　手錠
