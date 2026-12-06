@@ -987,3 +987,4 @@ brittle\脆い、痛みやすい
 murdered in cold blood\なんの情けもなく
 rubber\ゴム
 this book smacks of fascism\ファシズムの香りがする
+took his life\自殺した
