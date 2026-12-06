@@ -988,3 +988,4 @@ murdered in cold blood\なんの情けもなく
 rubber\ゴム
 this book smacks of fascism\ファシズムの香りがする
 took his life\自殺した
+I'll not coddle you\甘やかさない
