@@ -365,6 +365,11 @@
 
   // ---------- deck / group ops ----------
   var LAST = -1;  // "Last 100" = the newest cards at the end of the file
+  var RECENT = -2, RECENT_DAYS = 5;  // cards added (or edited) in the last 5 days, worked out from GitHub history
+  var recentOld = {word:null, jtoe:null};  // per deck: Set of lines that already existed 5 days ago (null = not known yet)
+  var recentState = {word:"idle", jtoe:"idle"};  // idle | loading | ready | error | notoken
+  function isRecent(c){ return !!recentOld[deck] && !recentOld[deck].has(c.raw); }
+  function recentCount(){ return recentOld[deck] ? cards.filter(isRecent).length : null; }
   function groupCount(){ return Math.max(1, Math.ceil(cards.length / GROUP_SIZE)); }
   function buildGroups(){
     groupSelect.textContent = "";
@@ -380,6 +385,13 @@
       last.textContent = "Last " + GROUP_SIZE + " (" + (cards.length - GROUP_SIZE + 1) + "–" + cards.length + ")";
       groupSelect.appendChild(last);
     }
+    if(cards.length){
+      var rc = recentCount(), st = recentState[deck];
+      var rec = document.createElement("option");
+      rec.value = String(RECENT);
+      rec.textContent = "Last " + RECENT_DAYS + " days " + (rc !== null ? "(" + rc + ")" : st === "loading" || st === "idle" ? "(loading…)" : "(unavailable)");
+      groupSelect.appendChild(rec);
+    }
     if(!cards.length){
       var e = document.createElement("option"); e.value = "0"; e.textContent = "No cards"; groupSelect.appendChild(e);
     }
@@ -387,6 +399,11 @@
     groupSelect.disabled = cards.length === 0;
   }
   function activeIndices(){
+    if(group === RECENT){
+      var r = [];
+      for(var k=0;k<cards.length;k++){ if(skipEmpty && !cards[k].hasAnswer) continue; if(isRecent(cards[k])) r.push(k); }
+      return r;
+    }
     var arr = [], start = group === LAST ? Math.max(0, cards.length - GROUP_SIZE) : group * GROUP_SIZE;
     var end = Math.min(start + GROUP_SIZE, cards.length);
     for(var i=start;i<end;i++){ if(skipEmpty && !cards[i].hasAnswer) continue; arr.push(i); }
@@ -409,7 +426,7 @@
     var p = order.indexOf(current);
     pos = p >= 0 ? p : Math.min(pos, Math.max(0, order.length-1));
   }
-  function savedGroup(){ var g = Number(lsGet("fc_group_" + deck)); return Number.isInteger(g) && g >= LAST ? g : 0; }
+  function savedGroup(){ var g = Number(lsGet("fc_group_" + deck)); return Number.isInteger(g) && g >= RECENT ? g : 0; }
 
   function selectDeck(name, keepPlace){
     deck = name; lsSet("fc_deck", name);
@@ -419,11 +436,11 @@
     if(!keepPlace){
       group = savedGroup();
       if(group === LAST && cards.length <= GROUP_SIZE) group = 0;
-      if(group !== LAST) group = Math.min(group, groupCount()-1);
+      if(group >= 0) group = Math.min(group, groupCount()-1);
       buildGroups(); shuffle();
     }
     else {
-      if(group !== LAST && group > groupCount()-1) group = groupCount()-1;
+      if(group >= 0 && group > groupCount()-1) group = groupCount()-1;
       if(group === LAST && cards.length <= GROUP_SIZE) group = 0;
       if(prevCount !== cards.length) buildGroups();
       reconcileOrder();
@@ -446,9 +463,13 @@
       updateAudio("", true);
       counter.textContent = "0 / 0";
       revealArea.hidden = true; badge.hidden = true; sideLabel.textContent = "";
-      frontText.innerHTML = cards.length
-        ? '<span class="empty-msg">No cards to show in this group.<br>Pick another group or turn off "Hide cards without an answer".</span>'
-        : '<span class="empty-msg">No cards yet.<br>Use "+ Add" to add your first word.</span>';
+      var rs = recentState[deck];
+      frontText.innerHTML = !cards.length ? '<span class="empty-msg">No cards yet.<br>Use "+ Add" to add your first word.</span>'
+        : group !== RECENT ? '<span class="empty-msg">No cards to show in this group.<br>Pick another group or turn off "Hide cards without an answer".</span>'
+        : rs === "notoken" ? '<span class="empty-msg">This list uses your GitHub history.<br>Connect this device to GitHub in Settings to use it.</span>'
+        : rs === "error" ? '<span class="empty-msg">Couldn\'t load your GitHub history.<br>Check your connection and reopen the page.</span>'
+        : !recentOld[deck] ? '<span class="empty-msg">Finding words added in the last ' + RECENT_DAYS + ' days…</span>'
+        : '<span class="empty-msg">No words were added in the last ' + RECENT_DAYS + ' days.</span>';
       hint.textContent = "";
       return;
     }
@@ -551,6 +572,35 @@
     });
   }
 
+  // What did the file look like 5 days ago? Anything not in that version counts as "recent".
+  function loadRecent(d){
+    if(!token || !repo){ recentState[d] = "notoken"; return Promise.resolve(); }
+    recentState[d] = "loading";
+    var until = new Date(Date.now() - RECENT_DAYS * 86400000).toISOString();
+    var path = DECKS[d].path;
+    return api("/commits?sha=" + BRANCH + "&path=" + encodeURIComponent(path) + "&until=" + encodeURIComponent(until) + "&per_page=1")
+      .then(function(list){
+        if(!list || !list.length) return "";  // the file didn't exist yet: every card is recent
+        return api("/contents/" + path + "?ref=" + list[0].sha).then(function(j){ return b64ToUtf8(j.content || ""); });
+      })
+      .then(function(oldText){
+        var set = new Set();
+        oldText.split(/\r?\n/).forEach(function(l){ set.add(l.replace(/\s+$/,"")); });
+        recentOld[d] = set; recentState[d] = "ready";
+      }, function(){ recentState[d] = "error"; });
+  }
+  function refreshRecent(){
+    var names = Object.keys(DECKS);
+    names.forEach(function(d){ if(!recentOld[d]) recentState[d] = token ? "loading" : "notoken"; });
+    if(loaded) buildGroups();
+    return Promise.all(names.map(loadRecent)).then(function(){
+      if(!loaded) return;
+      buildGroups();
+      if(group === RECENT){ if(order.length === 0) shuffle(); else reconcileOrder(); }
+      render(false);
+    });
+  }
+
   function appendLine(d, line, retried){
     return api("/contents/" + DECKS[d].path + "?ref=" + BRANCH).then(function(j){
       var text = b64ToUtf8(j.content || "");
@@ -563,7 +613,7 @@
       }).then(function(res){
         deckTexts[d] = text; deckSha[d] = res && res.content ? res.content.sha : null;
         lsSet("fc_cache_" + d, text);
-        if(d === deck) selectDeck(deck, true);
+        if(d === deck){ selectDeck(deck, true); buildGroups(); }
       });
     }).catch(function(err){
       // 409/422: the file changed on another device in the meantime — re-read and try once more
@@ -606,7 +656,7 @@
   el("shuffleBtn").addEventListener("click", function(){ shuffle(); render(); });
   groupSelect.addEventListener("change", function(){
     var g = Number(groupSelect.value);
-    if(!Number.isInteger(g) || g < LAST || g >= groupCount()) return;
+    if(!Number.isInteger(g) || g < RECENT || g >= groupCount()) return;
     group = g; lsSet("fc_group_" + deck, String(g)); shuffle(); render();
   });
   el("skipEmpty").addEventListener("change", function(e){ skipEmpty = e.target.checked; shuffle(); render(); });
@@ -648,7 +698,7 @@
   // refresh when coming back to the tab (picks up words added on another device)
   document.addEventListener("visibilitychange", function(){
     if(document.visibilityState === "visible" && loaded){
-      loadAll().then(function(changed){ if(changed) selectDeck(deck, true); });
+      loadAll().then(function(changed){ if(changed) selectDeck(deck, true); refreshRecent(); });
     }
   });
 
@@ -674,7 +724,7 @@
       lsSet("fc_repo", repo); lsSet("fc_token", token);
       refreshConnUI();
       toast("Connected to GitHub");
-      return loadAll().then(function(changed){ if(changed) selectDeck(deck, true); });
+      return loadAll().then(function(changed){ if(changed) selectDeck(deck, true); refreshRecent(); });
     }).catch(function(err){
       repo = oldRepo; token = oldToken;
       tokenStatus.textContent = err.status === 401 ? "This token isn't valid."
@@ -775,6 +825,7 @@
         }
         revealed = newLine !== null && revealed;
         selectDeck(deck, true);
+        buildGroups();
       }
       toast(newLine === null ? "Deleted" : "Saved");
       closeSheet();
@@ -829,6 +880,7 @@
     Object.keys(DECKS).forEach(function(d){ if(deckTexts[d] === null) deckTexts[d] = ""; });
     if(!loaded){ loaded = true; el("addBtn").disabled = false; selectDeck(deck, false); }
     else if(changed) selectDeck(deck, true);
+    refreshRecent();
   });
 })();
 </script>
