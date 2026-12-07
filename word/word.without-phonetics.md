@@ -996,3 +996,4 @@ clearance sale\在庫一掃セール
 engraved\彫刻する
 constellation\星座
 celestial\天体の
+gold foil\金箔
