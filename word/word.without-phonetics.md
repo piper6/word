@@ -994,3 +994,4 @@ carpenter\大工
 cuff\袖口　手錠
 clearance sale\在庫一掃セール
 engraved\彫刻する
+constellation\星座
