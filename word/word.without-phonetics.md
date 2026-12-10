@@ -997,3 +997,4 @@ engraved\彫刻する
 constellation\星座
 celestial\天体の
 gold foil\金箔
+landfill\埋め立て地
