@@ -1000,3 +1000,4 @@ gold foil\金箔
 landfill\埋め立て地
 roster\名簿
 discreet\分別のある
+cooking utensils\調理器具
