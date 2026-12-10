@@ -293,3 +293,4 @@ be followed byの逆\be preceded by
 ピッタリ対応する言葉\exact equivalent
 追い風\wind at my back
 運ゲー\luck-based game
+魅力を損なわせている\the flaws detract from/take away from its appeal
