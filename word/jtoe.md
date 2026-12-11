@@ -295,3 +295,4 @@ be followed byの逆\be preceded by
 運ゲー\luck-based game
 魅力を損なわせている\the flaws detract from/take away from its appeal
 皿を洗う\wash up
+(物理的に)すれ違う\pass each other
