@@ -1005,3 +1005,4 @@ tuck\押し込む
 draw up\作成する
 plaque\額縁
 the dog is wagging\首を振っている
+wholesome\健全な
