@@ -1003,3 +1003,4 @@ discreet\分別のある
 cooking utensils\調理器具
 tuck\押し込む
 draw up\作成する
+plaque\額縁
