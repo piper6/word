@@ -294,3 +294,4 @@ be followed byの逆\be preceded by
 追い風\wind at my back
 運ゲー\luck-based game
 魅力を損なわせている\the flaws detract from/take away from its appeal
+皿を洗う\wash up
