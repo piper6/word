@@ -1007,3 +1007,4 @@ plaque\額縁
 the dog is wagging\首を振っている
 wholesome\健全な
 filthy\汚い
+pawn shop\質店
