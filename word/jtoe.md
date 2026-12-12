@@ -296,3 +296,4 @@ be followed byの逆\be preceded by
 魅力を損なわせている\the flaws detract from/take away from its appeal
 皿を洗う\wash up
 (物理的に)すれ違う\pass each other
+心理戦\psychological warfare
