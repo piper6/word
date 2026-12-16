@@ -1011,3 +1011,4 @@ pawn shop\質店
 shove\押し付ける
 potluck\持ち寄った料理
 terrier\テリア犬
+lukewarm\ぬるい
