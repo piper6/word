@@ -298,3 +298,4 @@ be followed byの逆\be preceded by
 (物理的に)すれ違う\pass each other
 心理戦\psychological warfare
 死ぬほど\to death
+面接で出題される\come up in an interview
