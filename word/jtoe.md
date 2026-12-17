@@ -299,3 +299,4 @@ be followed byの逆\be preceded by
 心理戦\psychological warfare
 死ぬほど\to death
 面接で出題される\come up in an interview
+男らしくない\effeminate
