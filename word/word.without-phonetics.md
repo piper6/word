@@ -1013,3 +1013,4 @@ potluck\持ち寄った料理
 terrier\テリア犬
 lukewarm\ぬるい
 nagging thought\ひっかかるところ
+dismal news\気の重いニュース
