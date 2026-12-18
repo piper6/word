@@ -300,3 +300,4 @@ be followed byの逆\be preceded by
 死ぬほど\to death
 面接で出題される\come up in an interview
 男らしくない\effeminate
+外貨を稼ぐ\earn foreign exchange
