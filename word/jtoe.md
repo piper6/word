@@ -301,3 +301,4 @@ be followed byの逆\be preceded by
 面接で出題される\come up in an interview
 男らしくない\effeminate
 外貨を稼ぐ\earn foreign exchange
+後回しにする、優先しない\give lower priority to
