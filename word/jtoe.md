@@ -303,3 +303,4 @@ be followed byの逆\be preceded by
 外貨を稼ぐ\earn foreign exchange
 後回しにする、優先しない\give lower priority to
 時間を確保する\make time for
+身支度をする\get ready
