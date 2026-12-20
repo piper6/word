@@ -1005,7 +1005,7 @@ tuck\押し込む
 draw up\作成する
 plaque\額縁
 the dog is wagging\首を振っている
-wholesome\健全な
+wholesome food\健康に良い
 filthy\汚い
 pawn shop\質店
 shove\押し付ける
