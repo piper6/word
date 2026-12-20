@@ -1015,3 +1015,4 @@ lukewarm\ぬるい
 nagging thought\ひっかかるところ
 dismal news\気の重いニュース
 row(verb)\漕ぐ
+threw my sleep off kilter
