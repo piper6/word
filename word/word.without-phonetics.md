@@ -1017,3 +1017,4 @@ dismal news\気の重いニュース
 row(verb)\漕ぐ
 threw my sleep off kilter
 I made it past the first round\突破した
+tote\トートバッグ
