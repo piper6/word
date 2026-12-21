@@ -1018,3 +1018,4 @@ row(verb)\漕ぐ
 threw my sleep off kilter
 I made it past the first round\突破した
 tote\トートバッグ
+walk out\ストライキをする
