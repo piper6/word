@@ -304,3 +304,4 @@ be followed byの逆\be preceded by
 後回しにする、優先しない\give lower priority to
 時間を確保する\make time for
 身支度をする\get ready
+ぶっ続けで\at a stretch
