@@ -305,3 +305,4 @@ be followed byの逆\be preceded by
 時間を確保する\make time for
 身支度をする\get ready
 ぶっ続けで\at a stretch
+主人公感ある\it's giving main character
