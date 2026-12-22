@@ -308,3 +308,4 @@ be followed byの逆\be preceded by
 主人公感ある\it's giving main character
 一つ足りない\we are one short
 何気ない発言\a passing comment
+気まぐれで\on a whim
