@@ -309,3 +309,4 @@ be followed byの逆\be preceded by
 一つ足りない\we are one short
 何気ない発言\a passing comment
 気まぐれで\on a whim
+コラボしてる\is doing a collab with
