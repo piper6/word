@@ -306,7 +306,7 @@ be followed byの逆\be preceded by
 身支度をする\get ready
 ぶっ続けで\at a stretch
 主人公感ある\it's giving main character
-一つ足りない\we are one short
+(につかうのが)一つ足りない\we are one short on
 何気ない発言\a passing comment
 気まぐれで\on a whim
 コラボしてる\is doing a collab with
