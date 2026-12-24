@@ -310,3 +310,4 @@ be followed byの逆\be preceded by
 何気ない発言\a passing comment
 気まぐれで\on a whim
 コラボしてる\is doing a collab with
+最初の一歩を踏み出す\have a first stepping stone
