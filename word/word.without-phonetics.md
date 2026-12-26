@@ -1023,3 +1023,4 @@ compounding efforts\積み重ねの努力
 braid\ひも
 beige\ベージュ
 villa\大邸宅
+rake\かきあつめる
