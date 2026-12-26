@@ -1021,3 +1021,4 @@ tote\トートバッグ
 walk out\ストライキをする
 compounding efforts\積み重ねの努力
 braid\ひも
+beige\ベージュ
