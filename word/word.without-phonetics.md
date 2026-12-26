@@ -1020,3 +1020,4 @@ I made it past the first round\突破した
 tote\トートバッグ
 walk out\ストライキをする
 compounding efforts\積み重ねの努力
+braid\くつひも
