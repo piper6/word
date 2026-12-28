@@ -1026,3 +1026,4 @@ villa\大邸宅
 rake\かきあつめる
 colossal\巨大な
 gleam\ひらめき
+canoe\カヌー
