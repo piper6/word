@@ -314,3 +314,4 @@ be followed byの逆\be preceded by
 詳細を詰める\work out /finalize the details
 誘惑に負ける\give in to temptation
 〜しようとしない\not even bother to do
+全振りする\go all in something
