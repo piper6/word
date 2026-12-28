@@ -311,3 +311,4 @@ be followed byの逆\be preceded by
 気まぐれで\on a whim
 コラボしてる\is doing a collab with
 最初の一歩を踏み出す\have a first stepping stone
+詳細を詰める\work out /finalize the details
