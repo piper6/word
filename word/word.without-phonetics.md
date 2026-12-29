@@ -1028,3 +1028,4 @@ colossal\巨大な
 gleam\ひらめき
 canoe\カヌー
 deplete\使い尽くす
+plumber\配管工
