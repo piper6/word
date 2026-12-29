@@ -315,3 +315,4 @@ be followed byの逆\be preceded by
 誘惑に負ける\give in to temptation
 〜しようとしない\not even bother to do
 全振りする\go all in something
+気の利いた　洒落た\nifty
