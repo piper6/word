@@ -1030,3 +1030,4 @@ canoe\カヌー
 deplete\使い尽くす
 plumber\配管工
 forte\長所
+finesse\策略
