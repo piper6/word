@@ -319,3 +319,4 @@ be followed byの逆\be preceded by
 なんとなく\on a whim
 誰が一番稼げるか競っていた\competing to see who could make the most money
 どうやら〜らしい\apparently
+運ゲー、運任せ\dicey
