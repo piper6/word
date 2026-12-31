@@ -320,3 +320,4 @@ be followed byの逆\be preceded by
 誰が一番稼げるか競っていた\competing to see who could make the most money
 どうやら〜らしい\apparently
 運ゲー、運任せ\dicey
+曖昧さがない、白黒はっきりしている\clear-cut
