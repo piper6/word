@@ -321,3 +321,4 @@ be followed byの逆\be preceded by
 どうやら〜らしい\apparently
 運ゲー、運任せ\dicey
 曖昧さがない、白黒はっきりしている\clear-cut
+誤解を招く情報に基づいて行動する\act on misleading information
