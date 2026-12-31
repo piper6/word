@@ -318,3 +318,4 @@ be followed byの逆\be preceded by
 気の利いた　洒落た\nifty
 なんとなく\on a whim
 誰が一番稼げるか競っていた\competing to see who could make the most money
+どうやら〜らしい\apparently
