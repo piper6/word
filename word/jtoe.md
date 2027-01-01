@@ -333,3 +333,4 @@ be followed byの逆\be preceded by
 一緒にいて面白い\be interesting to be around
 バカにする、煽る\taunt
 放送される\air
+不正行為には当たらない\that doesn't count as cheating
