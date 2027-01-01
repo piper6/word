@@ -324,3 +324,4 @@ be followed byの逆\be preceded by
 誤解を招く情報に基づいて行動する\act on misleading information
 四つ会社があり、それぞれが100人の従業員をもつ\there are four companies, each with 100 employees
 借金を背負う\take on/go into debt
+まだまだ先は長い\has a long way to go
