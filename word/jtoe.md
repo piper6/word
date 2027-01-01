@@ -331,3 +331,4 @@ be followed byの逆\be preceded by
 埋もれている\be buried in
 〜するのに大いに役立つ(helpfulではない)\goes a long way toward doing
 一緒にいて面白い\be interesting to be around
+バカにする、煽る\taunt
