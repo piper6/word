@@ -325,3 +325,4 @@ be followed byの逆\be preceded by
 四つ会社があり、それぞれが100人の従業員をもつ\there are four companies, each with 100 employees
 借金を背負う\take on/go into debt
 まだまだ先は長い\has a long way to go
+留学する許可をもらう\get the go-ahead to study abroad
