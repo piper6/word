@@ -328,3 +328,4 @@ be followed byの逆\be preceded by
 留学する許可をもらう\get the go-ahead to study abroad
 近くにある\it is nearby
 音量を最大まで上げる\turn the volume all the way up
+埋もれている\be buried in
