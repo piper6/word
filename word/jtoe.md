@@ -330,3 +330,4 @@ be followed byの逆\be preceded by
 音量を最大まで上げる\turn the volume all the way up
 埋もれている\be buried in
 〜するのに大いに役立つ(helpfulではない)\goes a long way toward doing
+一緒にいて面白い\be interesting to be around
