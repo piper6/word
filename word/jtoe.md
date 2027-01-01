@@ -329,3 +329,4 @@ be followed byの逆\be preceded by
 近くにある\it is nearby
 音量を最大まで上げる\turn the volume all the way up
 埋もれている\be buried in
+〜するのに大いに役立つ(helpfulではない)\goes a long way toward doing
