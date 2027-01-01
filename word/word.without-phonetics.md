@@ -1033,3 +1033,4 @@ forte\長所
 finesse\策略
 turbulence\乱気流
 she comes across as entitled\特別扱いされて当然
+igloo\かまくら
