@@ -326,3 +326,4 @@ be followed byの逆\be preceded by
 借金を背負う\take on/go into debt
 まだまだ先は長い\has a long way to go
 留学する許可をもらう\get the go-ahead to study abroad
+近くにある\it is nearby
