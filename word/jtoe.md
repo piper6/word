@@ -327,3 +327,4 @@ be followed byの逆\be preceded by
 まだまだ先は長い\has a long way to go
 留学する許可をもらう\get the go-ahead to study abroad
 近くにある\it is nearby
+音量を最大まで上げる\turn the volume all the way up
