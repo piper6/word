@@ -334,3 +334,4 @@ be followed byの逆\be preceded by
 バカにする、煽る\taunt
 放送される\air
 不正行為には当たらない\that doesn't count as cheating
+落とし所を見つける\find a middle ground
