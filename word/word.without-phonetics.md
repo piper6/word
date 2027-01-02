@@ -1034,3 +1034,4 @@ finesse\策略
 turbulence\乱気流
 she comes across as entitled\特別扱いされて当然
 igloo\かまくら
+rug\絨毯
